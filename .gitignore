@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 .vscode/
 LANGGRAPH_TEACHING_GUIDE.md
+mental_wellness_graph.py
